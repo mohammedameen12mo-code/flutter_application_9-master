@@ -1,21 +1,15 @@
 import 'package:flutter/material.dart';
-
-import 'Indexpage.dart';
+import 'package:flutter_application_9/Homepage.dart';
 
 void main() {
   runApp(const MyApp());
 }
+
 class MyApp extends StatelessWidget {
   const MyApp({super.key});
 
   @override
   Widget build(BuildContext context) {
-    return MaterialApp(
-      debugShowCheckedModeBanner: false,
-      home: Indexpage(),
-    );
+    return MaterialApp(debugShowCheckedModeBanner: false, home: Homepage());
   }
 }
-
-
-
